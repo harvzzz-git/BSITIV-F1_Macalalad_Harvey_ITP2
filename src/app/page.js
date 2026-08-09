@@ -3,7 +3,7 @@ import HomeSection from './components/HomeSection';
 import AboutSection from './components/AboutSection';
 import SkillsSection from './components/SkillsSection';
 import ProjectsSection from './components/ProjectsSection';
-
+// import AchievementsSection from './components/AchievementsSection'; // if you add it
 import Footer from './components/Footer';
 
 export default function Home() {
@@ -15,7 +15,7 @@ export default function Home() {
         <AboutSection />
         <SkillsSection />
         <ProjectsSection />
-     
+        {/* <AchievementsSection /> */}
       </main>
       <Footer />
     </>
